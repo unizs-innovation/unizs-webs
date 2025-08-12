@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — UNI-ZS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container navbar">
+      <div class="brand"><img src="logo.png" alt="UNI-ZS"><div class="title">UNI-ZS</div></div>
+      <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a class="active" href="contact.html">Contact</a></li></ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section container">
+      <div class="contact-card">
+        <h2>Contact Us</h2>
+        <p class="small" style="color:var(--muted)">For collaborations, press, or questions — message us or email directly.</p>
+
+        <!-- Simple mailto form (no backend) -->
+        <form action="mailto:unizsthevisionfuture@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input id="name" class="input" name="Name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" class="input" name="Email" type="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" class="input" name="Message" rows="6" required></textarea>
+
+          <button type="submit" class="cta">Send Message</button>
+        </form>
+
+        <hr style="margin:18px 0; border-color: rgba(255,255,255,0.04)">
+
+        <p><strong>Email:</strong> <a href="mailto:unizsthevisionfuture@gmail.com">unizsthevisionfuture@gmail.com</a></p>
+        <p><strong>Phone:</strong> 7010355380</p>
+        <p><strong>Instagram:</strong> <a href="https://instagram.com/unizs_innovation" target="_blank">@unizs_innovation</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 UNI-ZS</p>
+      <div class="social-icons">
+        <a href="https://instagram.com/unizs_innovation" target="_blank"><img src="icons/instagram.png" alt="Instagram"></a>
+        <a href="#" target="_blank"><img src="icons/linkedin.png" alt="LinkedIn"></a>
+        <a href="#" target="_blank"><img src="icons/github.png" alt="GitHub"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
